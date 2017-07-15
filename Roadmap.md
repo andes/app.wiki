@@ -5,6 +5,8 @@
 ## 🔥 Milestones
 
 ### 01/08/2017: Lanín 🗻
-- [ ] app 1.0
-- [ ] api 1.0
-- [ ] mobile 1.0
+- [ ] Primera versión 1.0 en producción de api, web app & mobile app
+- [ ] Publicación del sitio oficial https://www.andes.gob.ar
+
+
+
