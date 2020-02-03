@@ -111,7 +111,7 @@ export class MiComponent {
 
 
 
-* __ngFor__: Interar sobre una variable de tipo array, con nombre descriptivo, tango el array como el item que itera. Angular tiene variable de contexto como _index_, _even_, _odd_, _first_ y _last_.
+* __ngFor__: Interar sobre una variable de tipo array, con nombre descriptivo, tanto el array como el item que itera. Angular tiene variable de contexto como _index_, _even_, _odd_, _first_ y _last_.
 
 ```html
 <div *ngFor="let prestacion of prestaciones; let i = index; let esPar = odd">
@@ -154,7 +154,7 @@ La primera división importante es separar la vista de los elementos visuales de
 
 El segundo punto importante es cuando tenemos un __*ngFor__. En la mayoría de los casos amerita crear una nueva componente, salvo que el contenido del for sea muy pequeño. 
 
-Un hecho importante que marca esto, es que no se pueden crear virtuals para un item dentro de un for, así que esa ese es un buen indicio de que necesitamos otra componente. 
+Un hecho importante que marca esto, es que no se pueden crear virtuals para un item dentro de un for, así que  ese es un buen indicio de que necesitamos otra componente. 
 
 Separar el item del listado, mejora la legibilidad del código, evita condiciones muy complejas, se puede aprovecha los virtuals, los metodos no quedan hiper-parametrizados y los archivos son más pequeños mejorando la posibilidad de trabajo en paralelo. 
 
