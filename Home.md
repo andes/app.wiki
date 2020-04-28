@@ -29,6 +29,13 @@
 ```
 - Nomenclatura de archivos: __Kebab Case__ (nombre-de-archivo.component.ts)
 
+## Angular no detecta cambios
+
+Algunos sistemas operativos tienen restricción en la cantidad de archivos para monitorizar, por eso hay que cambiar la cantidad de watches permitidas:
+```
+echo fs.inotify.max_user_watches=524288 | sudo tee /etc/sysctl.d/40-max-user-watches.conf && sudo sysctl --system
+```
+
 ## Estructuración de modulos
 
 Todo __desarollo nuevo__ debe comenzar en la carpeta `apps`, con la palabra clave del modulo como nombre de carpeta raíz. 
