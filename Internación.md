@@ -20,9 +20,7 @@ Los estados creados por defecto para una cama son:
 
 * **disponible**: representa una cama que se encuentra en condiciones de ser ocupada por cualquier paciente.
 * **ocupada**: cama en uso por un paciente internado.
-
 * **bloqueada**: cama que se inactivó temporalmente debido a reparación, por contener un paciente en aislamiento, por falta de personal o algún otro motivo.
-
 * **inactiva**: cama que fue dada de baja. Este estado refleja una cama que ya no se puede volver a utilizar, por lo que no se puede cambiar de esta estado a otro.
 
 ### Alta, Baja y Modificación de la cama
