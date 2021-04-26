@@ -94,7 +94,7 @@ Primero en principal el identado de los tags HTML, el contenido de un tag debe i
 </plex-copy>
 ```
 
-* __ngIf__: Dentro del if solo se puede poner una condición. Nada de concatenar _and_ con diferentes variables. Si este es el caso se debe llevar a un virtual a la componentes, pudiendo así desarrollar mejor la lógica del elemento.
+* __ngIf__: Dentro del if solo se puede poner una condición. Nada de concatenar _and_ con diferentes variables. ~~Si este es el caso se debe llevar a un virtual a la componentes~~ Se recomiendo precalcular el valor en el **OnInit** o **OnChanges**, pudiendo así desarrollar mejor la lógica del elemento.
 
 ```html
 <plex-button type="success" *ngIf="canDelete">
@@ -105,10 +105,10 @@ Primero en principal el identado de los tags HTML, el contenido de un tag debe i
 ```ts
 export class MiComponent {
 
-    get canDelete() {
+    ngOnInit() {
         const tengoPermiso = this.auth.check('mi:permiso');
         const agendaDisponible = this.agenda.estado === 'disponible'
-        return  tengoPermiso && agendaDisponible;  
+        this.canDelete = tengoPermiso && agendaDisponible;  
     }
 
 }
