@@ -25,9 +25,8 @@ Luego ingresar su usuario y contraseña
 ## Integración de SIP Plus y Andes
 
 La integración entre Andes y SIP Plus es posible debido a qué para el registro de prestaciones de un paciente en Andes se utiliza la terminología clínica global (SNOMED) que permite realizar un mapeo con las variables definidas en el diccionario de datos de SIP Plus. 
-El mapeo entre los conceptos Snomed referidos a controles perinatales y el diccionario de variables utilizado por SIP Plus se detalla a continuación.
-
-
+El mapeo entre los conceptos Snomed referidos a controles perinatales y el diccionario de variables utilizado por SIP Plus se detalla a continuación:
+[Mapeo Snomed-Sip Plus](https://github.com/andes/andesMicroservices/files/6345766/insert-query-mapping.txt).
 
 ## ¿Cómo funciona esta integración?
 
