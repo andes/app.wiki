@@ -7,9 +7,13 @@ Es resultado de una la evolución que ha tenido el Sistema Informático Perinata
 SIP Plus provee web services para el intercambio de datos con otros sistemas. La forma de utilizar el funcionamiento del web services se detalla en la siguiente documentación
 [Web services SIP Plus](http://www.sipplus.org/fromDocs/webservices-provided.html).
 
-Para conectarse al web services es necesario contar con un usuario y contraseña creado en SIP Plus. 
-El tipo de Autorización utilizado es “Basic Auth” con username y password. El usuario debe tener el permiso "AccessWebServices", si además el usuario tiene el permiso "AccessAllInstitutions" podrá acceder a todos los registros del paciente.
-Para agregar/modificar datos es necesario que el usuario tenga el permiso "EditForms".
+Para conectarse al web services es necesario contar con un usuario y contraseña creado en SIP Plus.
+El tipo de Autorización utilizado es “Basic Auth” con username y password. 
+
+Si el usuario tiene permisos de:
+* "AccessWebServices" podrá conectarse al webservice.
+* "AccessAllInstitutions" podrá acceder a todos los registros del paciente.
+* "EditForms": podrá agregar/modificar datos en los registros.
 
 Ejemplo autenticación por postman: 
 
