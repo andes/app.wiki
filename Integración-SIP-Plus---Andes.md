@@ -11,6 +11,7 @@ Para conectarse al web services es necesario contar con un usuario y contraseña
 El tipo de Autorización utilizado es “Basic Auth” con username y password. El usuario debe tener el permiso "AccessWebServices", si además el usuario tiene el permiso "AccessAllInstitutions" podrá acceder a todos los registros del paciente.
 Ejemplo autenticación por postman: ![Authorization](file:///home/celeste/Im%C3%A1genes/userSipPlus.png)
 
+
 **Ejemplo de un registro clínico:**
 La url para realizar registros y consultas es la siguiente: 
 https://sipplus.org:9000/record/AR/DNI/numeroDocumento
