@@ -4,10 +4,10 @@ El Sistema Informático Perinatal plus (SIP+) es un Sistema web constituido por 
 Es resultado de una la evolución que ha tenido el Sistema Informático Perinatal (SIP)  (CLAP/SMR).
 
 ## Web services provistos por SIP Plus
-SIP Plus dispone de un web services que permite enviar y recibir datos de registro a otros sistemas. La forma de activar el funcionamiento del web services se detalla en la siguiente documentación
-[Web services SIP Plus](http://www.sipplus.org/fromDocs/webservices-invoke.html).
+SIP Plus provee web services para el intercambio de datos con otros sistemas. La forma de utilizar el funcionamiento del web services se detalla en la siguiente documentación
+[Web services SIP Plus](http://http://www.sipplus.org/fromDocs/webservices-provided.html).
 
-Para conectarse al web services es necesario contar con un usuario y contraseña creado en SIP Plus.  El tipo de Autorización utilizado es “Basic Auth” con username y password.
+Para conectarse al web services es necesario contar con un usuario y contraseña creado en SIP Plus.  El tipo de Autorización utilizado es “Basic Auth” con username y password. El usuario debe tener el permiso "AccessWebServices", Si además el usuario tiene el permiso "AccessAllInstitutions" podrá acceder a todos los registros del paciente.
 
 **Ejemplo de un registro clínico:**
 La url para realizar registros y consultas es la siguiente: 
