@@ -9,7 +9,10 @@ SIP Plus provee web services para el intercambio de datos con otros sistemas. La
 
 Para conectarse al web services es necesario contar con un usuario y contraseña creado en SIP Plus. 
 El tipo de Autorización utilizado es “Basic Auth” con username y password. El usuario debe tener el permiso "AccessWebServices", si además el usuario tiene el permiso "AccessAllInstitutions" podrá acceder a todos los registros del paciente.
-Ejemplo autenticación por postman: ![Authorization](file:///home/celeste/Im%C3%A1genes/userSipPlus.png)
+
+Ejemplo autenticación por postman: 
+
+![Authorization](https://user-images.githubusercontent.com/19591224/121073613-1a534f80-c7a9-11eb-8dea-42c637743325.png)
 
 
 **Ejemplo de un registro clínico:**
